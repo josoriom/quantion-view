@@ -18,7 +18,7 @@ function toFloats(bytes: ArrayBuffer): Float64Array {
   return new Float64Array(bytes);
 }
 
-export async function openFile(url: string, _name: string): Promise<void> {
+export async function openFile(url: string): Promise<void> {
   await invoke("open_sample", { url, headers: headersFor(url) ?? [] });
 }
 

@@ -68,7 +68,7 @@ export const SampleLoader = memo(function SampleLoader({
   useEffect(() => {
     let live = true;
     startQuery();
-    openFile(url, name)
+    openFile(url)
       .finally(endQuery)
       .then(() => {
         if (!live) return;
